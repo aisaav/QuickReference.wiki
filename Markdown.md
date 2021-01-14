@@ -75,5 +75,8 @@ Inline images
 * followed by a set of square brackets, containing the alt attribute text for the image; 
 * followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes
 
-
-
+Examples
+`![Github Logo][glogo]`
+![Github Logo][glogo]
+`[glogo]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png`
+[glogo]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
