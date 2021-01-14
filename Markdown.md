@@ -109,9 +109,9 @@ Markdown lets you add backslash escapes to certain characters to prevent them fr
 * \!   exclamation mark
 
 
-###References & Sources used
+### References & Sources used
 
-[Markdown Cheatsheet][1]
+[Markdown Cheatsheet][1]  
 [Dairing Fireball- detailed explanations][2]
 
 [1]: https://warpedvisions.org/projects/markdown-cheat-sheet/
