@@ -30,17 +30,16 @@ Here is a page for some markdown formatting commands and tricks I often use
 | Alternative Code Representation | Represent text as code | Double indent - will end when indent pattern does not match |
 | Horizontal Rules | Add a divider to break up sections of text | Way 1: `* * *` Way 2: `***` Way 3: `- - -` Way 4:`----` |
 
+### Tables
+Markdown also lets you create tables to format your documents to create a table you can do the following, add \| pipes and \- to show table divisions and use \: to align text
+
+`| Header Cell| Header cell 2| ... | Header Cell n |
+|---|:---|---|---:|
+| Cell | Cell | Cell | Cell | `
 ---
 ## Definitions
 Define items by using \[]:  
-Example: 
-Bottled water
-: $ 1.25
-: $ 1.55 (Large)
-
-Milk
-Pop
-: $ 1.75
+Example: `[id]: value`
 
 ## Links
 | Name | Description | Comand/Syntax |
