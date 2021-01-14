@@ -26,12 +26,31 @@ Here is a page for some markdown formatting commands and tricks I often use
 | Blockquotes | Quote text | `>Text` |
 | Nested Blockquotes | Quote text within a quoted text | `> >Text` |
 | Bullet lists | Create bullet lists (3 types) | Type 1: `*Text` Type 2: `-Text` Type 3: `+Text` |
-| Numbered Lists | Create a numbered list with a number, a period, and space | `1. Text` note: subsequent paragraphs of a list item must have matching indent, avoid accidental numbered lists with \. |
+| Numbered Lists | Create a numbered list with a number, a period, and space | `1. Text` note: subsequent paragraphs of a list item must have matching indent, avoid accidental numbered lists with `\.` |
 | Alternative Code Representation | Represent text as code | Double indent - will end when indent pattern does not match |
 | Horizontal Rules | Add a divider to break up sections of text | Way 1: `* * *` Way 2: `***` Way 3: `- - -` Way 4:`----` |
 
 ---
 
 ## Span Elements
+| Name | Description | Comand/Syntax |
+| --- | --- | --- |
+| Links | Add embedded link to your page | This is `[an example](http://example.com/ "Title")` inline link. `[This link](http://example.net/)` has no title attribute. |
+| Local Source Links | Reference a resource on same server | `[Text](/resource/)` |
+| Reference Style Links | Different way to create links with references | This is `[an example][id]` reference-style link. Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: http://example.com/  "Optional Title Here"` |
+
+ #### Link examples summary
+* Square brackets containing the link identifier (optionally indented from the left margin using up to three spaces);
+* followed by a colon;
+* followed by one or more spaces (or tabs);
+* followed by the URL for the link;
+* optionally followed by a title attribute for the link, enclosed in double or single quotes, or enclosed in parentheses
+Examples:
+`I get 10 times more traffic from [Google][] than from`
+`[Yahoo][] or [MSN][].`
+
+  `[google]: http://google.com/        "Google"`
+  `[yahoo]:  http://search.yahoo.com/  "Yahoo Search"`
+  `[msn]:    http://search.msn.com/    "MSN Search"`
 
 
