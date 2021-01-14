@@ -32,7 +32,7 @@ Here is a page for some markdown formatting commands and tricks I often use
 
 ---
 
-## Span Elements
+## Links
 | Name | Description | Comand/Syntax |
 | --- | --- | --- |
 | Links | Add embedded link to your page | This is `[an example](http://example.com/ "Title")` inline link. `[This link](http://example.net/)` has no title attribute. |
@@ -61,6 +61,15 @@ Examples:
 than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 [MSN](http://search.msn.com/ "MSN Search").`
 
+## Images
+| Name | Description | Comand/Syntax |
+| --- | --- | --- |
+| Inline Image Syntax | * An exclamation mark: !;
+* followed by a set of square brackets, containing the alt attribute text for the image;
+* followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes | `![Alt text](/path/to/img.jpg)
+
+![Alt text](/path/to/img.jpg "Optional title")` |
+| Reference Image Syntax | Similar concept to referenced style links | `![Alt text][id]` Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: url/to/image  "Optional title attribute"`|
 
 
 
