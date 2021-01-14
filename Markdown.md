@@ -2,6 +2,7 @@
 Here is a page for some markdown formatting commands and tricks I often use
 
 ***
+
 ## Inline Markups
 | Name | Description | Comand/Syntax |
 | --- | --- | --- |
