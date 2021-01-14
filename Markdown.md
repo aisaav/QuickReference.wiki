@@ -31,6 +31,16 @@ Here is a page for some markdown formatting commands and tricks I often use
 | Horizontal Rules | Add a divider to break up sections of text | Way 1: `* * *` Way 2: `***` Way 3: `- - -` Way 4:`----` |
 
 ---
+## Definitions
+Define items by using \[]:  
+Example: 
+Bottled water
+: $ 1.25
+: $ 1.55 (Large)
+
+Milk
+Pop
+: $ 1.75
 
 ## Links
 | Name | Description | Comand/Syntax |
@@ -91,3 +101,11 @@ Markdown lets you add backslash escapes to certain characters to prevent them fr
 * \-   minus sign (hyphen)
 * \.   dot
 * \!   exclamation mark
+
+
+###References & Sources used
+[Markdown Cheatsheet][1]
+[Dairing Fireball- detailed explanations][2]
+
+[1]:
+[2]:
