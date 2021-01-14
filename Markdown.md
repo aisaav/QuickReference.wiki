@@ -37,11 +37,11 @@ Note: can also **nest these _syntax styles_**
 ### Tables
 Markdown also lets you create tables to format your documents to create a table you can do the following, add \| pipes and \- to show table divisions and use \: to align text
 
-`| Header Cell| Header cell 1| ... | Header Cell n |`
+```| Header Cell| Header cell 1| ... | Header Cell n |
 
-`|---|:---|---|---:|`
+|---|:---|---|---:|
 
-`| Cell | Cell | Cell | Cell |` 
+| Cell | Cell | Cell | Cell |``` 
 
 | Header Cell| Header cell 1| ... | Header Cell n |
 |---|:---|---|---:|
