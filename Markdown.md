@@ -76,14 +76,14 @@ Inline images
 * followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes
 
 Examples
-`![Github Logo][gl]`
+|`![Github Logo][gl]`
 
 `[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png`
 
 or 
 
-`![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)`
+`![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)` |
 
-Produce: 
+| Produce: 
 
-![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)
+![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) |
