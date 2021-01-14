@@ -23,7 +23,7 @@ The purpose of this repo is to keep a log of example, code snippets, and shortcu
 * JavaScript
 * LaTex
 * Linux
-* [Markdown](Home/Markdown/)
+* [Markdown](Markdown/)
 * MongoDB
 * Notion
 * Linear Algebra Concepts
