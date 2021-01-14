@@ -34,8 +34,14 @@ Here is a page for some markdown formatting commands and tricks I often use
 Markdown also lets you create tables to format your documents to create a table you can do the following, add \| pipes and \- to show table divisions and use \: to align text
 
 `| Header Cell| Header cell 2| ... | Header Cell n |
+
 |---|:---|---|---:|
+
 | Cell | Cell | Cell | Cell | `
+
+| Header Cell| Header cell 2| ... | Header Cell n |
+|---|:---|---|---:|
+| Cell | Cell | Cell | Cell |
 
 ---
 ## Definitions
