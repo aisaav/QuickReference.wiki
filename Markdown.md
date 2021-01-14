@@ -47,11 +47,16 @@ Here is a page for some markdown formatting commands and tricks I often use
 * optionally followed by a title attribute for the link, enclosed in double or single quotes, or enclosed in parentheses 
 
 Examples:
-`I get 10 times more traffic from [Google][] than from`
-`[Yahoo][] or [MSN][].`
 
-  `[google]: http://google.com/        "Google"`
-  `[yahoo]:  http://search.yahoo.com/  "Yahoo Search"`
-  `[msn]:    http://search.msn.com/    "MSN Search"`
+> `I get 10 times more traffic from [Google][] than from`
+> `[Yahoo][] or [MSN][].`
+
+>   `[google]: http://google.com/        "Google"`
+>   `[yahoo]:  http://search.yahoo.com/  "Yahoo Search"`
+>   `[msn]:    http://search.msn.com/    "MSN Search"`
+
+> `I get 10 times more traffic from [Google](http://google.com/ "Google")
+than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
+[MSN](http://search.msn.com/ "MSN Search").`
 
 
