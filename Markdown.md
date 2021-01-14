@@ -68,15 +68,8 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 | Inline Image Syntax | Add an image inline method  | `![Alt text](/path/to/img.jpg) ![Alt text](/path/to/img.jpg "Optional title")` |
 | Reference Image Syntax | Similar concept to referenced style links | `![Alt text][id]` Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: url/to/image  "Optional title attribute"`|
 
-#### Images example summary:
-
-Inline images
-* An exclamation mark:! 
-* followed by a set of square brackets, containing the alt attribute text for the image; 
-* followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes
-
-Examples
-| `![Github Logo][gl]``[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png`
+|Example | Code | Result |
+| --- | --- | --- |
+| Github Logo image | `![Github Logo][gl]``[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png`
 or `![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)` |
-Produce: ![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) |
-| --- | --- |
+![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) |
