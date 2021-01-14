@@ -77,6 +77,6 @@ Inline images
 
 Examples
 `![Github Logo][glogo]`
-![Github Logo][glogo]
 `[glogo]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png`
+![Github Logo][glogo]
 [glogo]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
