@@ -33,6 +33,7 @@ Note: can also **nest these _syntax styles_**
 | Numbered Lists | Create a numbered list with a number, a period, and space | `1. Text` note: subsequent paragraphs of a list item must have matching indent, avoid accidental numbered lists with `\.` |
 | Alternative Code Representation | Represent text as code | Double indent - will end when indent pattern does not match |
 | Horizontal Rules | Add a divider to break up sections of text | Way 1: `* * *` Way 2: `***` Way 3: `- - -` Way 4:`----` |
+| Task Lists | Add a checkbox style todo list | `- [x] checked ` or `- [] unchecked` |
 
 ### Tables
 Markdown also lets you create tables to format your documents to create a table you can do the following, add \| pipes and \- to show table divisions and use \: to align text
