@@ -118,7 +118,9 @@ Markdown lets you add backslash escapes to certain characters to prevent them fr
 ### References & Sources used
 
 [Markdown Cheatsheet][1]  
-[Dairing Fireball- detailed explanations][2]
+[Dairing Fireball- detailed explanations][2]   
+[Github Docs][3]
 
 [1]: https://warpedvisions.org/projects/markdown-cheat-sheet/
 [2]: https://daringfireball.net/projects/markdown/syntax#block
+[3]: https://docs.github.com/en/free-pro-team@latest/github/writing-on-github/basic-writing-and-formatting-syntax
