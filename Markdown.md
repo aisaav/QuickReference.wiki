@@ -68,7 +68,7 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 | Inline Image Syntax | Add an image inline method  | `![Alt text](/path/to/img.jpg) ![Alt text](/path/to/img.jpg "Optional title")` |
 | Reference Image Syntax | Similar concept to referenced style links | `![Alt text][id]` Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: url/to/image  "Optional title attribute"`|
 
-Images example summary:
+#### Images example summary:
 
 Inline images
 * An exclamation mark:! 
