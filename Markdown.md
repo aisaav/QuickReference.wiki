@@ -44,7 +44,8 @@ Here is a page for some markdown formatting commands and tricks I often use
 * followed by a colon;
 * followed by one or more spaces (or tabs);
 * followed by the URL for the link;
-* optionally followed by a title attribute for the link, enclosed in double or single quotes, or enclosed in parentheses. 
+* optionally followed by a title attribute for the link, enclosed in double or single quotes, or enclosed in parentheses 
+
 Examples:
 `I get 10 times more traffic from [Google][] than from`
 `[Yahoo][] or [MSN][].`
