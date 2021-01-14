@@ -38,6 +38,7 @@ Here is a page for some markdown formatting commands and tricks I often use
 | Links | Add embedded link to your page | This is `[an example](http://example.com/ "Title")` inline link. `[This link](http://example.net/)` has no title attribute. |
 | Local Source Links | Reference a resource on same server | `[Text](/resource/)` |
 | Reference Style Links | Different way to create links with references | This is `[an example][id]` reference-style link. Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: http://example.com/  "Optional Title Here"` |
+| Automatic Links | Show actual text of URL while also making it a link | `<http://example.com/>` |
 
  #### Link examples summary
 * Square brackets containing the link identifier (optionally indented from the left margin using up to three spaces);
@@ -68,7 +69,8 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 | Reference Image Syntax | Similar concept to referenced style links | `![Alt text][id]` Then, anywhere in the document, you define your link label like this, on a line by itself: `[id]: url/to/image  "Optional title attribute"`|
 
 Images example summary:
-In line images
+
+Inline images
 * An exclamation mark:! 
 * followed by a set of square brackets, containing the alt attribute text for the image; 
 * followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes
