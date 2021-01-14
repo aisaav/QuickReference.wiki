@@ -1,5 +1,5 @@
 # Notion
-List of commands and syntax possibilities available with Notion
+List of commands and syntax possibilities available with Notion  
 Notes:
 * cmd = cmd for mac & control for windows/linux
 * option = option for mac & shift for windows/linux
@@ -17,7 +17,8 @@ Notes:
 | Go back a page | Go back up the page hierarchy | `cmd + [` or `cmd + option + u` |
 | Go forward a page | Go down the page hierarchy | `cmd + ]` |
 | Dark Mode | Switch theme to darkmode | `cmd + shift + l` |
-| Duplicate Content | Creates a duplicate as you drag and drop | `option` (use alt on windows/linux) |
+| Duplicate Content | Creates a duplicate as you drag and drop | `option` (use alt on windows/linux) or `cmd + d` if content is selected|
+| Delete selected block | Delete a selected block | `backspace` or `delete` |
 
 ---
 
@@ -66,4 +67,18 @@ The following elements can be made using Markdown syntax or the commands in pare
 ---
 
 ## Editing and Moving Blocks
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Select/ Deselect Current Block | Select the block you are currently in or clear selected blocks | `esc` |
+|Select Block Cursor | Select the block your cursor is currently in | `cmd + a` |
+| Open image in Fullscreen/ Exit full screen | Open a selected image in fullscreen or exit full screen | `space` |
+| Select different block | Select a different Block than the one you are currently in | ` up/down left/right arrow keys` |
+| Expand block selection | Expand selection up or down | `cmd + up/down arrow keys` |
+| Select/Deselect entire block | Select or deselect an entire block | `cmd + shift + click` (alt instead of cmd for windows/linux) |
+| Select all blocks in between | Select another block & all blocks in between | `shift + click` |
+| Change/Edit selected blocks | change the type of block, the color, or to edit, duplicate, or move the block. You'll see a text box at the top of the menu that pops up. Just type the action, block or color you want | `cmd + /` |
+| Board View Select multiple cards | Select and edit multiple cards in Board view | `cmd + /` |
+| Expand all/ Collapse all toggle list | Expands or closes all toggles in a toggle list | `cmd + option + t` |
+| Apply last color/highlight | Applies last color formatting used | `cmd + shift + h` |
 
+## \@ Commands
