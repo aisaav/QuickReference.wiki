@@ -6,8 +6,8 @@ Here is a page for some markdown formatting commands and tricks I often use
 ## Inline Markups
 | Name | Description | Comand/Syntax |
 | --- | --- | --- |
-| Italics | Turns text into __italics__ | `_Text_` or `__Text__`|
-| Bold | Turns text into **bold** | `*Bold*` or `**Bold**`|
+| Italics | Turns text into _italics_ | `_Text_` or `*Text*`|
+| Bold | Turns text into **bold** | `__Bold__` or `**Bold**`|
 | Code | Turns a snippet of text into code format | ``code()`` |
 
 ## Headers
