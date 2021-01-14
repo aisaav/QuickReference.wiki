@@ -70,5 +70,4 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 
 |Example | Code | Result |
 | --- | --- | --- |
-| Github Logo image | `![Github Logo][gl]``[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png` or `![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)` |
-![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) |
+| Github Logo image | `![Github Logo][gl]``[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png` or `![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)` | ![Github Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png) |
