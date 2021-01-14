@@ -9,6 +9,10 @@ Here is a page for some markdown formatting commands and tricks I often use
 | Italics | Turns text into _italics_ | `_Text_` or `*Text*`|
 | Bold | Turns text into **bold** | `__Bold__` or `**Bold**`|
 | Code | Turns a snippet of text into code format | ``code()`` |
+| Strikethrough	| Cross out ~~text ~~ | `~~Text~~` |
+| All bold and italic | Turns text into ***bold and italic*** | `***Text***` |
+
+Note: can also **nest these _syntax styles_**
 
 ## Headers
 | Name | Description | Comand/Syntax |
