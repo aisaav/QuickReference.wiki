@@ -6,8 +6,8 @@ Here is a page for some markdown formatting commands and tricks I often use
 ## Inline Markups
 | Name | Description | Comand/Syntax |
 | --- | --- | --- |
-| Italics | Turns text into _italics_ | `_Text_` |
-| Bold | Turns text into **bold** | `**Bold**` |
+| Italics | Turns text into _italics_ | `_Text_` or `__Text__`|
+| Bold | Turns text into **bold** | `*Bold*` or `**Bold**`|
 | Code | Turns a snippet of text into code format | ``code()`` |
 
 ## Headers
@@ -60,5 +60,7 @@ Examples:
 > `I get 10 times more traffic from [Google](http://google.com/ "Google")
 than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 [MSN](http://search.msn.com/ "MSN Search").`
+
+
 
 
