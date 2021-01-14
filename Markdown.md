@@ -64,7 +64,7 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 ## Images
 | Name | Description | Comand/Syntax |
 | --- | --- | --- |
-| Inline Image Syntax | * An exclamation mark: !;
+| Inline Image Syntax | * An exclamation mark:!
 * followed by a set of square brackets, containing the alt attribute text for the image;
 * followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes | `![Alt text](/path/to/img.jpg)
 
