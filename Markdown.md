@@ -74,3 +74,20 @@ than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
 | Github Logo image reference | `![Github Logo][gl]` `[gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png` | ![Github Logo2][gl] | 
 
 [gl]: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+
+---
+## Misc & Summary
+### Backslash escapes
+Markdown lets you add backslash escapes to certain characters to prevent them from being mistaken for syntax
+* \\   backslash
+* \`   backtick
+* \*   asterisk
+* \_   underscore
+* \{}  curly braces
+* \[]  square brackets
+* \()  parentheses
+* \#   hash mark
+* \+   plus sign
+* \-   minus sign (hyphen)
+* \.   dot
+* \!   exclamation mark
