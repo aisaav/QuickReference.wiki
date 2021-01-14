@@ -82,3 +82,5 @@ The following elements can be made using Markdown syntax or the commands in pare
 | Apply last color/highlight | Applies last color formatting used | `cmd + shift + h` |
 
 ## \@ Commands
+
+## \[[ Commands
