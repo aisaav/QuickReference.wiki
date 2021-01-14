@@ -36,6 +36,7 @@ Markdown also lets you create tables to format your documents to create a table 
 `| Header Cell| Header cell 2| ... | Header Cell n |
 |---|:---|---|---:|
 | Cell | Cell | Cell | Cell | `
+
 ---
 ## Definitions
 Define items by using \[]:  
