@@ -101,6 +101,46 @@ The following elements can be made using Markdown syntax or the commands in pare
 ### Inline
 | Name | Description | Syntax/Commands |
 | --- | --- | --- |
+| Mention | Mention a page or a person | `/mention` |
+| Date/Reminder | Add a timestamp or reminder to a page | `/date or /reminder` |
+| Equation | Add TeX formula in line | `/equation` |
+| Emoji | Add an emoji | `/emoji` |
+
+### Database
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Inline | Specifies an inlined insertion view of a database | Add the `-inline` view flag to a database block |
+| Full | Specifies a full page view of a database, creates a new page for a database under parent page | Add the `-full` view flag to a database block |
+| Table | Create a database table | `/table-ViewFlag` |
+| Board | Create a KanBan board | `/board-ViewFlag` |
+| Calendar | Create a calendar | `/calendar-ViewFlag` |
+| Gallery | Create a gallery | `/gallery-ViewFlag` |
+| Timeline | Create a timeline | `/timeline-ViewFlag` |
+| Linked | Create a linked database, essentially a copy of an existing database that can be manipulated for different representations of shared data | `/linked` |
+
+### Media
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Image | Upload or embed an image | `/image` |
+| PDF | Paste in pdf url- displayed inline | `/pdf` |
+| Web Bookmark | Paste a URL to a website for inline web bookmark | `/book` |
+| Video | Upload or embed a video | `/video` |
+| Audio | Upload or embed audio | `/audio` |
+| Code | Create a code block | `/code` |
+| File | Upload or embed a file | `/file` |
+| Embed | Embed a compatible embed [Notion embeds][1] | `/embed` |
+
+
+### Advanced 
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Comment | Add a comment on any block | `/comment` |
+| Duplicate | Create a duplicate of current block | `/duplicate` |
+| Move | Move a block to a different page | `/moveto` |
+| Table of Contents | Create a table of contents | `/toc` |
+| Template/ Button | Creates a template button | `/button` or `/template` |
+| Breadcrumb Menu | Inserts a breadcrumb menu that shows where the current page in the workspace | `/bread` |
+| Math/LaTeX | Lets you write mathematical equations and symbols | `/math` or `/latex` |
 
 ## Additional Commands
 
