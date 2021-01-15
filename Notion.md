@@ -163,9 +163,9 @@ The following elements can be made using Markdown syntax or the commands in pare
 **Tip**: When you use [[ , the dropdown menu will show **page linking** options first. When you use + , the dropdown menu will show **page creation** options first.
 
 ## References/ Summary
-[Notion][2]
-[Notion templates][3]
-[Notion shortcuts][4]
+[Notion][2]  
+[Notion templates][3]  
+[Notion shortcuts][4]  
 
 [1]: https://www.notion.so/Embeds-6b7133323590447b9d8e963c136ebce5
 [2]: https://www.notion.so/
