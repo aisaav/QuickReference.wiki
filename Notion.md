@@ -83,6 +83,22 @@ The following elements can be made using Markdown syntax or the commands in pare
 
 ---
 ## Slash Commands
+### Basic
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Text Block | Creates new text Block | `/text` or `/plain` |
+| Page | Creates new page (opens automatically when followed with `enter`) | `/page` |
+| Bullet List | Creates bulleted list | `/bullet` |
+| Numbered List | Creates numbered list | `/num` |
+| Todo | Creates todo-list with checkboxes | `/todo` |
+| Toggle | Creates Toggle list | `/toggle` |
+| Divider | Creates light grey divider | `/div` |
+| Quote | Creates Quote Block | `/quote` |
+| Headers | Creates a header block | `/h1 or /#` for Large Heading, `/h2 or /##` for medium heading, `/h3 or /###` for small heading |
+| Link | Creates link to another page in workspace | `/link` |
+| Clear | Clears the / menu | `esc` |
+
+### Inline
 | Name | Description | Syntax/Commands |
 | --- | --- | --- |
 
@@ -104,4 +120,4 @@ The following elements can be made using Markdown syntax or the commands in pare
 | Create a sub-page | Create a sub-page, Use your cursor or arrow keys to select + Add new sub-page in the dropdown that appears | `[[` or `+` \+ NameOfSubPage |
 | Create a new page elsewhere | Create a new page elsewhere, Use your cursor or arrow keys to select ↗ Add new page in... in the dropdown that appears, then select the page or database where you'd like that page to be added | `[[` or `+` \+ NameNewPage |
 
-**Tip**: When you use [[, the dropdown menu will show **page linking** options first. When you use +, the dropdown menu will show **page creation** options first.
+**Tip**: When you use [[ , the dropdown menu will show **page linking** options first. When you use + , the dropdown menu will show **page creation** options first.
