@@ -161,3 +161,13 @@ The following elements can be made using Markdown syntax or the commands in pare
 | Create a new page elsewhere | Create a new page elsewhere, Use your cursor or arrow keys to select ↗ Add new page in... in the dropdown that appears, then select the page or database where you'd like that page to be added | `[[` or `+` \+ NameNewPage |
 
 **Tip**: When you use [[ , the dropdown menu will show **page linking** options first. When you use + , the dropdown menu will show **page creation** options first.
+
+## References/ Summary
+[Notion][2]
+[Notion templates][3]
+[Notion shortcuts][4]
+
+[1]: https://www.notion.so/Embeds-6b7133323590447b9d8e963c136ebce5
+[2]: https://www.notion.so/
+[3]: https://www.notion.so/Start-with-a-template-bb41254105cd48b7ad69a6bebad7a08c
+[4]: https://www.notion.so/Learn-the-shortcuts-66e28cec810548c3a4061513126766b0
