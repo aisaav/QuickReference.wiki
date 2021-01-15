@@ -81,6 +81,27 @@ The following elements can be made using Markdown syntax or the commands in pare
 | Expand all/ Collapse all toggle list | Expands or closes all toggles in a toggle list | `cmd + option + t` |
 | Apply last color/highlight | Applies last color formatting used | `cmd + shift + h` |
 
-## \@ Commands
+---
+## Slash Commands
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
 
-## \[[ Commands
+## Additional Commands
+
+### \@ Commands
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Mention a Person | Add a workspace member to a block/comment- user will be notified & shown where the mention is | `@ + MentionName` |
+| Mention a Page | Add a page link that will update if page is changed | `@ + PageName` |
+| Mention a Date | Add a date in any format (example options: yesterday, today, tomorrow, 1/2/2020, next Wednesday, etc) | `@ + Date` |
+| Add a reminder | Add a reminder for a date | `@remind + Date` |
+| Dissmiss \@ Command menu | To type @ and dismiss commands | \@ + `esc` |
+
+### \[[ Commands and \+ Commands
+| Name | Description | Syntax/Commands |
+| --- | --- | --- |
+| Link a page | Link a page to your workspace | `[[` or `+` \+ NameOfPage |
+| Create a sub-page | Create a sub-page, Use your cursor or arrow keys to select + Add new sub-page in the dropdown that appears | `[[` or `+` \+ NameOfSubPage |
+| Create a new page elsewhere | Create a new page elsewhere, Use your cursor or arrow keys to select ↗ Add new page in... in the dropdown that appears, then select the page or database where you'd like that page to be added | `[[` or `+` \+ NameNewPage |
+
+**Tip**: When you use [[, the dropdown menu will show **page linking** options first. When you use +, the dropdown menu will show **page creation** options first.
